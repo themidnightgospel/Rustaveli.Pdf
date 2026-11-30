@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796018879927,
+  "lastUpdate": 1796019067842,
   "repoUrl": "https://github.com/themidnightgospel/Rustaveli.Pdf",
   "entries": {
     "Rustaveli.Pdf": [
@@ -14017,6 +14017,113 @@ window.BENCHMARK_DATA = {
             "range": "± 0.77",
             "unit": "ms",
             "extra": "QuestPDF 2026.5.0: 23.8 ms, −65%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "bubachelidze1@gmail.com",
+            "name": "Bitchiko Tchelidze",
+            "username": "themidnightgospel"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "90d4b941ad42f033352009444ac4b56d0cdc86ff",
+          "message": "Merge pull request #327 from themidnightgospel/dependabot/nuget/native-graphics-1eedee5dc4\n\nBump the native-graphics group with 4 updates",
+          "timestamp": "2026-11-30T10:06:07+04:00",
+          "tree_id": "f0b90a104b81491265fa741d55f659ab1c8f036c",
+          "url": "https://github.com/themidnightgospel/Rustaveli.Pdf/commit/90d4b941ad42f033352009444ac4b56d0cdc86ff"
+        },
+        "date": 1796019066722,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Invoice · time",
+            "value": 0.753,
+            "range": "± 0.02",
+            "unit": "ms",
+            "extra": "QuestPDF 2026.5.0: 2.30 ms, −67%"
+          },
+          {
+            "name": "Invoice · allocated",
+            "value": 114.099,
+            "unit": "KB",
+            "extra": "QuestPDF 2026.5.0: 359 KB, −68%"
+          },
+          {
+            "name": "Invoice · file size",
+            "value": 6.642,
+            "unit": "KB",
+            "extra": "QuestPDF 2026.5.0: 14.7 KB, −55%"
+          },
+          {
+            "name": "Report · time",
+            "value": 133.87,
+            "range": "± 5.28",
+            "unit": "ms",
+            "extra": "QuestPDF 2026.5.0: 195 ms, −31%"
+          },
+          {
+            "name": "Report · allocated",
+            "value": 1441.867,
+            "unit": "KB",
+            "extra": "QuestPDF 2026.5.0: 8,192 KB, −82%"
+          },
+          {
+            "name": "Report · file size",
+            "value": 171.695,
+            "unit": "KB",
+            "extra": "QuestPDF 2026.5.0: 950 KB, −82%"
+          },
+          {
+            "name": "LargeTable · time",
+            "value": 255.589,
+            "range": "± 1.18",
+            "unit": "ms",
+            "extra": "QuestPDF 2026.5.0: 620 ms, −59%"
+          },
+          {
+            "name": "LargeTable · allocated",
+            "value": 20784.18,
+            "unit": "KB",
+            "extra": "QuestPDF 2026.5.0: 121,374 KB, −83%"
+          },
+          {
+            "name": "LargeTable · file size",
+            "value": 568.252,
+            "unit": "KB",
+            "extra": "QuestPDF 2026.5.0: 1,042 KB, −45%"
+          },
+          {
+            "name": "Images · time",
+            "value": 51.707,
+            "range": "± 1.42",
+            "unit": "ms",
+            "extra": "QuestPDF 2026.5.0: 1,196 ms, −96%"
+          },
+          {
+            "name": "Images · allocated",
+            "value": 2406.594,
+            "unit": "KB",
+            "extra": "QuestPDF 2026.5.0: 17,170 KB, −86%"
+          },
+          {
+            "name": "Images · file size",
+            "value": 138.802,
+            "unit": "KB",
+            "extra": "QuestPDF 2026.5.0: 3,498 KB, −96%"
+          },
+          {
+            "name": "Eight documents in parallel · time",
+            "value": 5.937,
+            "range": "± 0.17",
+            "unit": "ms",
+            "extra": "QuestPDF 2026.5.0: 13.0 ms, −54%"
           }
         ]
       }
